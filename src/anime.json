@@ -2266,7 +2266,7 @@
   {
     "id": "sheet-bleach-thousand-year-blood-war",
     "title": "Bleach: Thousand-Year Blood War",
-    "status": "Backlog",
+    "status": "Completed",
     "episodes": 40,
     "score": 5,
     "genre": "Action, Supernatural, Shounen",
@@ -2275,7 +2275,7 @@
     "latestEpisodeYear": 2024,
     "synopsis": "The final war begins as the Soul Reapers face the Quincy empire.",
     "image": "",
-    "lastUpdated": "2026-10-01T03:30:16.802Z",
+    "lastUpdated": "2026-12-19T07:05:07.396Z",
     "genres": [
       "Action",
       "Supernatural",
@@ -3276,7 +3276,7 @@
     "id": "sheet-liar-game",
     "title": "Liar Game",
     "status": "Completed",
-    "episodes": 13,
+    "episodes": 26,
     "score": 3,
     "genre": "",
     "studio": "",
@@ -3814,5 +3814,38 @@
     "mediaType": "OVA / Special",
     "metadataSource": "manami-project/anime-offline-database",
     "metadataUpdatedAt": "2026-10-04T17:34:54.872Z"
+  },
+  {
+    "id": "anime-9205d3ed-c218-4f04-9324-cf041430a2d2",
+    "title": "King’s Game",
+    "status": "Backlog",
+    "episodes": 12,
+    "score": null,
+    "genre": "action, adapted into japanese movie, adapted into other media, asia, based on a light novel, battle royale, censored uncensored version, death, death game, dementia, drama, drastic change of life",
+    "studio": "animation studio seven",
+    "year": 2017,
+    "latestEpisodeYear": 2017,
+    "synopsis": "",
+    "image": "",
+    "genres": [
+      "action",
+      "adapted into japanese movie",
+      "adapted into other media",
+      "asia",
+      "based on a light novel",
+      "battle royale",
+      "censored uncensored version",
+      "death",
+      "death game",
+      "dementia",
+      "drama",
+      "drastic change of life"
+    ],
+    "studios": [
+      "animation studio seven"
+    ],
+    "mediaType": "Series",
+    "metadataSource": "manami-project/anime-offline-database",
+    "metadataUpdatedAt": "2026-12-19T07:05:07.397Z"
   }
 ]
