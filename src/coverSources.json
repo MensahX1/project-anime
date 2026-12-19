@@ -4165,5 +4165,25 @@
       "https://simkl.com/anime/2838478"
     ],
     "dataset": "manami-project/anime-offline-database"
+  },
+  "King’s Game": {
+    "url": "https://cdn.myanimelist.net/images/anime/3/88190.jpg",
+    "matchedTitle": "Ousama Game The Animation",
+    "type": "TV",
+    "year": 2017,
+    "matchScore": 1180,
+    "providers": [
+      "https://anidb.net/anime/13335",
+      "https://anilist.co/anime/99698",
+      "https://anime-planet.com/anime/kings-game",
+      "https://animecountdown.com/706661",
+      "https://animenewsnetwork.com/encyclopedia/anime.php?id=19973",
+      "https://anisearch.com/anime/12684",
+      "https://kitsu.app/anime/13727",
+      "https://livechart.me/anime/2816",
+      "https://myanimelist.net/anime/36027",
+      "https://simkl.com/anime/706661"
+    ],
+    "dataset": "manami-project/anime-offline-database"
   }
 }
