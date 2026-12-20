@@ -3276,7 +3276,7 @@
     "id": "sheet-liar-game",
     "title": "Liar Game",
     "status": "Completed",
-    "episodes": 26,
+    "episodes": 13,
     "score": 3,
     "genre": "",
     "studio": "",
@@ -3288,7 +3288,7 @@
     "mediaType": "Series",
     "franchiseName": "Liar Game",
     "metadataSource": "manami-project/anime-offline-database",
-    "metadataUpdatedAt": "2026-10-11T18:05:02.950Z"
+    "metadataUpdatedAt": "2026-12-20T17:46:08.435Z"
   },
   {
     "id": "anime-death-parade",
@@ -3819,7 +3819,7 @@
     "id": "anime-9205d3ed-c218-4f04-9324-cf041430a2d2",
     "title": "King’s Game",
     "status": "Backlog",
-    "episodes": 12,
+    "episodes": 13,
     "score": null,
     "genre": "action, adapted into japanese movie, adapted into other media, asia, based on a light novel, battle royale, censored uncensored version, death, death game, dementia, drama, drastic change of life",
     "studio": "animation studio seven",
@@ -3846,6 +3846,6 @@
     ],
     "mediaType": "Series",
     "metadataSource": "manami-project/anime-offline-database",
-    "metadataUpdatedAt": "2026-12-19T07:05:07.397Z"
+    "metadataUpdatedAt": "2026-12-20T17:46:08.854Z"
   }
 ]
