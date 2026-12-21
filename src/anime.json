@@ -3818,7 +3818,7 @@
   {
     "id": "anime-9205d3ed-c218-4f04-9324-cf041430a2d2",
     "title": "King’s Game",
-    "status": "Backlog",
+    "status": "Completed",
     "episodes": 12,
     "score": 3,
     "genre": "action, adapted into japanese movie, adapted into other media, asia, based on a light novel, battle royale, censored uncensored version, death, death game, dementia, drama, drastic change of life",
@@ -3827,6 +3827,7 @@
     "latestEpisodeYear": 2017,
     "synopsis": "",
     "image": "",
+    "lastUpdated": "2026-12-21T05:38:33.976Z",
     "genres": [
       "action",
       "adapted into japanese movie",
