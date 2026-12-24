@@ -81,9 +81,9 @@ npm run build
 
 ## Release
 
-The deployed app displays its build-time **Last deployed** timestamp in the footer, making stale PWA sessions easy to identify. AniVault remains a small, low-maintenance anime library inside Personal HQ; other personal records use their own private storage rather than the anime catalog.
+The deployed app displays its build-time **Last deployed** timestamp in the footer, making stale PWA sessions easy to identify. AniVault remains a small, low-maintenance anime library inside The Safehouse; other personal records use their own private storage rather than the anime catalog.
 
-## Personal HQ preview and private dashboard setup
+## The Safehouse preview and private dashboard setup
 
 This branch adds a GTA-inspired personal hub at the existing app URL; `?view=anime` opens the unmodified AniVault experience. Hydration, workouts, drag/tap workout sequences assigned by local calendar date, and mission planning are separate from anime catalog data. Preview mode is explicitly temporary and does not save personal information.
 

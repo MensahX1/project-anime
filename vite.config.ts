@@ -11,8 +11,8 @@ export default defineConfig({
     registerType:"autoUpdate",
     includeAssets:["covers/*.{jpg,jpeg,png,webp}"],
     manifest:{
-      name:"Personal HQ",
-      short_name:"Personal HQ",
+      name:"The Safehouse",
+      short_name:"The Safehouse",
       description:"Private personal dashboard and anime library",
       theme_color:"#09090b",
       background_color:"#09090b",
