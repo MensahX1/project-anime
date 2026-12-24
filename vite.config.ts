@@ -11,9 +11,9 @@ export default defineConfig({
     registerType:"autoUpdate",
     includeAssets:["covers/*.{jpg,jpeg,png,webp}"],
     manifest:{
-      name:"AniVault",
-      short_name:"AniVault",
-      description:"Richie’s personal anime library",
+      name:"Personal HQ",
+      short_name:"Personal HQ",
+      description:"Private personal dashboard and anime library",
       theme_color:"#09090b",
       background_color:"#09090b",
       display:"standalone",

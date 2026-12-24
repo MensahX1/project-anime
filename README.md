@@ -81,4 +81,17 @@ npm run build
 
 ## Release
 
-The deployed app displays its build-time **Last deployed** timestamp in the footer, making stale PWA sessions easy to identify. AniVault is intended to remain a small, low-maintenance personal library rather than grow into a general-purpose tracking service.
+The deployed app displays its build-time **Last deployed** timestamp in the footer, making stale PWA sessions easy to identify. AniVault remains a small, low-maintenance anime library inside Personal HQ; other personal records use their own private storage rather than the anime catalog.
+
+## Personal HQ preview and private dashboard setup
+
+This branch adds a GTA-inspired personal hub at the existing app URL; `?view=anime` opens the unmodified AniVault experience. Hydration, workouts, drag/tap workout sequences assigned by local calendar date, and mission planning are separate from anime catalog data. Preview mode is explicitly temporary and does not save personal information.
+
+For real private cross-device sync:
+1. Create a Supabase Free project in the owner's account; don't enable paid features. In the SQL Editor apply `supabase/migrations/0001_personal_dashboard.sql`. This creates an owner allowlist in an unexposed schema and enforces row-level access on every record.
+2. Enable Google OAuth in Supabase Authentication using an OAuth web client in the owner's Google Cloud account. Set its authorized redirect URI to the one shown by Supabase. In Supabase Authentication URL Configuration, set the deployed app's GitHub Pages base as Site URL and add the exact production redirect URL (`https://mensahx1.github.io/project-anime/`) plus local development URLs only if needed.
+3. Set `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY` in `.env.local` for development. For GitHub Pages, use repository Actions variables with these same names and wire them into the build job. They are public configuration values; **never** use the Supabase service-role or secret key in frontend env. No personal event data belongs in this repository.
+4. Sign in once with the owner's Google account. By default all users are denied dashboard data. In the Supabase dashboard, verify the owner's Google identity, copy the user UUID from Authentication > Users, then run `insert into private.life_owners(user_id) values ('OWNER_USER_UUID');` in the secure SQL Editor. The UUID is not committed. Reload, verify the correct account can read/write, and verify an unauthenticated session cannot access records.
+5. Run the existing test/build and catalog checks and review the app before deployment. The planner is initially manual; external calendar synchronization is not configured.
+
+Free projects can pause with inactivity. No public repository secrets, no server-role credentials, and no health logs in GitHub.
